@@ -1,1 +1,9 @@
-Welcome to the COMP313_Team_4 wiki!
+# Background
+
+# Literature Review
+
+# Project Proposal
+
+# Architecture
+
+
