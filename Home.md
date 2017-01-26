@@ -7,5 +7,5 @@ There are many websites providing similar futures except most of these rely on t
 ## Project Proposal
 
 ## Architecture
-![](http://imgur.com/KrjsYfo)
+![architecture](http://i.imgur.com/KrjsYfo.png)
 
