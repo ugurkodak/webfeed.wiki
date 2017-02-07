@@ -1,7 +1,7 @@
 # Web Feed
 
 ## Background
-"Popular Web" is a web application project aiming to create a central browsing website that connects to the most popular media platforms' APIs and displays their most popular content in a filterable manner.
+WebFeed is a web application project aiming to create a central browsing website that connects to the most popular media platforms' APIs and displays their most popular content in a filterable manner.
 ## Literature Review
 There are many websites providing similar futures except most of these rely on their own content creators and manual updates. Our goal is to be completely automated and simplistic.
 ## Project Proposal
